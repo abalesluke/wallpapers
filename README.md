@@ -1,5 +1,8 @@
 # Wallpapers
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+
 A personal collection of **AI-generated wallpapers** for desktop customization, Linux setups, anime aesthetics, and modern visual themes.
 
 This repository includes wallpapers inspired by **Kali Linux**, **Arch Linux**, **Linux ricing**, **anime artwork**, cyber aesthetics, fantasy themes, dark themes, and clean desktop designs.
